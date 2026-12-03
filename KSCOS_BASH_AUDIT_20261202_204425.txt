@@ -1,0 +1,1436 @@
+========== KSCOS AUTOMATIC REPAIR ==========
+[1/8] Checking Git changes...
+ M .metadata
+ M analysis_options.yaml
+ M android/app/src/main/AndroidManifest.xml
+ M android/app/src/main/res/drawable-v21/launch_background.xml
+ M android/app/src/main/res/drawable/launch_background.xml
+ M android/app/src/main/res/values-night/styles.xml
+ M android/app/src/main/res/values/styles.xml
+ M ios/Runner/Base.lproj/LaunchScreen.storyboard
+ M ios/Runner/Info.plist
+ M lib/main.dart
+ M pubspec.lock
+ M pubspec.yaml
+A  test/student_counter_claim_token_test.dart
+ M test/widget_test.dart
+?? ARCHITECTURE.md
+?? BUILD_PROGRESS.md
+?? BUILD_STATUS.md
+?? CAMPUS_PILOT_CHECKLIST.md
+?? DATABASE_SETUP.md
+?? DATASET_RESEARCH.md
+?? DEPLOYMENT_GUIDE.md
+?? DESIGN_SYSTEM.md
+?? FEATURE_COMPLETION_MATRIX.md
+?? FINAL_ACCEPTANCE_REPORT.md
+?? FINAL_IMPLEMENTATION_REPORT.md
+?? FINAL_RELEASE_STATUS.md
+?? HANDOFF_NEXT_SESSION.md
+?? HARDWARE_TEST_REPORT.md
+?? IMPLEMENTATION_PLAN.md
+?? KSCOS_BASH_AUDIT_20261202_204425.txt
+?? LIVE_BACKEND_TEST_REPORT.md
+?? PERFORMANCE_AUDIT.md
+?? PERFORMANCE_FINAL_REPORT.md
+?? PHASE_3_IMPLEMENTATION_REPORT.md
+?? PHASE_3_RECOVERY_REPORT.md
+?? PHASE_4_COMPLETION_REPORT.md
+?? PHASE_5_COMPLETION_REPORT.md
+?? PHASE_6_FINAL_COMPLETION_REPORT.md
+?? PRODUCTION_READINESS_AUDIT.md
+?? PROJECT_AUDIT.md
+?? REAL_BACKEND_VERIFICATION.md
+?? REFERENCE_APP_RESEARCH.md
+?? RELEASE_CHECKLIST.md
+?? REMAINING_WORK.md
+?? RESEARCH_NOTES.md
+?? RESUME_STATUS.md
+?? ROLE_AUTHENTICATION_REPORT.md
+?? SECURITY_AUDIT.md
+?? SECURITY_FINAL_REPORT.md
+?? TEST_EVIDENCE.md
+?? WEB_DEPLOYMENT_GUIDE.md
+?? android/app/src/main/res/drawable/kscos_splash_icon.xml
+?? android/app/src/main/res/values-v31/
+?? android/app/src/main/res/values/colors.xml
+?? devtools_options.yaml
+?? lib/core/
+?? lib/features/
+?? lib/shared/
+?? reports/
+?? supabase/
+?? test/account_password_test.dart
+?? test/admin_identity_management_screen_test.dart
+?? test/admin_identity_repository_test.dart
+?? test/admin_repository_test.dart
+?? test/all_modules_test.dart
+?? test/assistant_command_router_test.dart
+?? test/assistant_voice_service_test.dart
+?? test/auth_session_source_test.dart
+?? test/cart_atomic_batch_test.dart
+?? test/cart_persistence_test.dart
+?? test/catalog_cache_test.dart
+?? test/catalog_search_test.dart
+?? test/checkout_coupon_test.dart
+?? test/counter_sale_receipt_test.dart
+?? test/counter_transaction_test.dart
+?? test/creator_portfolio_link_test.dart
+?? test/delivery_assignment_repository_test.dart
+?? test/delivery_screen_test.dart
+?? test/inventory_movement_history_sheet_test.dart
+?? test/luxe_components_test.dart
+?? test/luxe_suite_extension_test.dart
+?? test/mandatory_auth_routing_test.dart
+?? test/notification_center_screen_test.dart
+?? test/notification_repository_test.dart
+?? test/onboarding_test.dart
+?? test/order_detail_reorder_screen_test.dart
+?? test/order_integrity_test.dart
+?? test/order_pickup_pass_test.dart
+?? test/order_refund_workflow_test.dart
+?? test/order_submission_test.dart
+?? test/order_workflow_policy_test.dart
+?? test/owner_demo_mode_test.dart
+?? test/owner_financial_summary_test.dart
+?? test/owner_inventory_repository_test.dart
+?? test/pending_order_queue_test.dart
+?? test/pickup_qr_preview_test.dart
+?? test/pickup_qr_token_test.dart
+?? test/production_readiness_test.dart
+?? test/reorder_workflow_test.dart
+?? test/server_page_loader_test.dart
+?? test/shop_and_xerox_test.dart
+?? test/smart_search_sheet_test.dart
+?? test/splash_and_router_test.dart
+?? test/student_counter_center_sheet_test.dart
+?? test/student_demo_auth_test.dart
+?? test/student_demo_login_screen_test.dart
+?? test/student_demo_store_test.dart
+?? test/supabase_integration_test.dart
+?? test/wishlist_repository_test.dart
+?? test/xerox_job_repository_test.dart
+?? test/xerox_job_screens_test.dart
+?? test/xerox_pdf_document_test.dart
+?? test/xerox_wizard_screen_test.dart
+?? web/
+[2/8] Installing dependencies...
+Resolving dependencies...
+Downloading packages...
+  cli_util 0.6.1 (0.6.2 available)
+  cross_file 0.3.5+5 (0.4.0 available)
+  cupertino_icons 1.0.9 (2.0.0 available)
+  go_router 18.1.4 (18.1.5 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.11.1 (1.12.0 available)
+  octo_image 2.1.5 (2.3.0 available)
+  permission_handler_platform_interface 4.4.1 (4.5.0 available)
+  qr 3.0.3 (4.0.1 available)
+  test_api 0.7.14 (0.7.15 available)
+  vector_graphics 1.3.1 (1.3.2 available)
+  vector_graphics_compiler 1.3.7 (1.3.8 available)
+  vector_math 2.4.3 (2.4.4 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+14 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+[3/8] Formatting Dart files...
+Formatted lib/core/motion/motion_tier.dart
+Formatted lib/core/theme/app_theme.dart
+Formatted lib/core/theme/app_colors.dart
+Formatted lib/core/theme/app_typography.dart
+Formatted lib/core/services/account_profile_service.dart
+Formatted lib/core/services/hardware_services.dart
+Formatted lib/core/services/app_preferences_service.dart
+Formatted lib/core/services/notification_engine.dart
+Formatted lib/core/services/owner_demo_service.dart
+Formatted lib/core/services/supabase_auth_service.dart
+Formatted lib/core/services/server_validation_service.dart
+Formatted lib/core/widgets/kscos_button.dart
+Formatted lib/core/widgets/luxe_surface.dart
+Formatted lib/core/widgets/luxe_states.dart
+Formatted lib/core/widgets/luxe_nav_bar.dart
+Formatted lib/core/widgets/kscos_badge.dart
+Formatted lib/core/widgets/luxe_chip.dart
+Formatted lib/core/widgets/luxe_text_field.dart
+Formatted lib/core/widgets/kscos_brand_logo.dart
+Formatted lib/core/widgets/demo_mode_banner.dart
+Formatted lib/core/widgets/kscos_bottom_nav.dart
+Formatted lib/core/widgets/creator_portfolio_link.dart
+Formatted lib/core/widgets/menu_item_card.dart
+Formatted lib/core/widgets/luxe_sheet.dart
+Formatted lib/core/widgets/luxe_button.dart
+Formatted lib/core/widgets/luxe_card.dart
+Formatted lib/core/widgets/luxe_dialog.dart
+Formatted lib/features/home/student_home_screen.dart
+Formatted lib/features/home/smart_search_sheet.dart
+Formatted lib/features/home/campus_rush_widget.dart
+Formatted lib/features/owner/inventory_movement_history_sheet.dart
+Formatted lib/features/owner/pickup_qr_scanner_dialog.dart
+Formatted lib/features/auth/password_recovery_screen.dart
+Formatted lib/features/auth/login_screen.dart
+Formatted lib/features/auth/role_selection_screen.dart
+Formatted lib/features/shop/shop_detail_screen.dart
+Formatted lib/features/pos/pos_screen.dart
+Formatted lib/features/pos/counter_transaction_history_sheet.dart
+Formatted lib/features/ai_assistant/ai_assistant_screen.dart
+Formatted lib/features/ai_assistant/assistant_command_router.dart
+Formatted lib/features/ai_assistant/ai_assistant_fab.dart
+Formatted lib/features/cart/checkout_screen.dart
+Formatted lib/features/orders/student_counter_center_sheet.dart
+Formatted lib/features/orders/order_tracking_screen.dart
+Formatted lib/features/orders/reorder_workflow.dart
+Formatted lib/features/account/settings_screen.dart
+Formatted lib/features/account/profile_screen.dart
+Formatted lib/features/account/about_screen.dart
+Formatted lib/features/xerox/xerox_wizard_screen.dart
+Formatted lib/features/xerox/xerox_pdf_document.dart
+Formatted lib/features/onboarding/onboarding_screen.dart
+Formatted lib/features/wishlist/wishlist_screen.dart
+Formatted lib/shared/providers/campus_providers.dart
+Formatted lib/shared/repositories/catalog_cache.dart
+Formatted lib/shared/repositories/supabase_campus_repository.dart
+Formatted lib/shared/repositories/mock_campus_repository.dart
+Formatted lib/shared/repositories/cart_persistence.dart
+Formatted lib/shared/repositories/catalog_search.dart
+Formatted lib/shared/repositories/wishlist_repository.dart
+Formatted lib/shared/repositories/delivery_assignment_repository.dart
+Formatted lib/shared/repositories/pending_order_sync.dart
+Formatted lib/shared/models/owner_financial_summary.dart
+Formatted lib/shared/models/order_refund_workflow.dart
+Formatted lib/shared/models/user_role.dart
+Formatted lib/shared/models/student_counter_claim_token.dart
+Formatted lib/shared/models/cart_state.dart
+Formatted lib/shared/models/counter_sale_receipt.dart
+Formatted lib/shared/models/counter_transaction.dart
+Formatted lib/shared/models/order_submission.dart
+Formatted lib/shared/models/pickup_qr_preview.dart
+Formatted lib/shared/models/pickup_qr_token.dart
+Formatted test/assistant_command_router_test.dart
+Formatted test/notification_repository_test.dart
+Formatted test/pickup_qr_preview_test.dart
+Formatted test/owner_financial_summary_test.dart
+Formatted test/order_submission_test.dart
+Formatted test/inventory_movement_history_sheet_test.dart
+Formatted test/production_readiness_test.dart
+Formatted test/order_integrity_test.dart
+Formatted test/student_counter_center_sheet_test.dart
+Formatted test/reorder_workflow_test.dart
+Formatted test/luxe_suite_extension_test.dart
+Formatted test/catalog_search_test.dart
+Formatted test/catalog_cache_test.dart
+Formatted test/owner_inventory_repository_test.dart
+Formatted test/shop_and_xerox_test.dart
+Formatted test/pickup_qr_token_test.dart
+Formatted test/cart_atomic_batch_test.dart
+Formatted test/creator_portfolio_link_test.dart
+Formatted test/order_detail_reorder_screen_test.dart
+Formatted test/supabase_integration_test.dart
+Formatted test/widget_test.dart
+Formatted test/auth_session_source_test.dart
+Formatted test/xerox_job_repository_test.dart
+Formatted test/counter_sale_receipt_test.dart
+Formatted test/order_refund_workflow_test.dart
+Formatted test/mandatory_auth_routing_test.dart
+Formatted test/onboarding_test.dart
+Formatted test/splash_and_router_test.dart
+Formatted test/wishlist_repository_test.dart
+Formatted test/all_modules_test.dart
+Formatted test/luxe_components_test.dart
+Formatted test/order_pickup_pass_test.dart
+Formatted test/student_counter_claim_token_test.dart
+Formatted test/delivery_assignment_repository_test.dart
+Formatted test/cart_persistence_test.dart
+Formatted test/owner_demo_mode_test.dart
+Formatted test/smart_search_sheet_test.dart
+Formatted 159 files (108 changed) in 0.63 seconds.
+[4/8] Flutter analysis...
+Analyzing kscos_canteen...                                      
+
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/core/services/account_profile_service.dart:33:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/core/services/account_profile_service.dart:69:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/core/services/account_profile_service.dart:95:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/account/profile_screen.dart:365:13 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/account/profile_screen.dart:521:25 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/account/profile_screen.dart:526:25 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/ai_assistant/ai_assistant_screen.dart:288:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/ai_assistant/ai_assistant_screen.dart:445:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/ai_assistant/ai_assistant_screen.dart:455:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/ai_assistant/ai_assistant_screen.dart:498:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/ai_assistant/ai_assistant_screen.dart:533:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/ai_assistant/ai_assistant_screen.dart:539:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/features/shop/shop_detail_screen.dart:592:25 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/models/order_submission.dart:150:9 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/models/order_submission.dart:174:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/models/pickup_qr_preview.dart:54:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/models/pickup_qr_preview.dart:64:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/cart_persistence.dart:25:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/catalog_cache.dart:111:11 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/catalog_cache.dart:182:5 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/catalog_search.dart:76:11 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/delivery_assignment_repository.dart:273:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/delivery_assignment_repository.dart:449:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/delivery_assignment_repository.dart:468:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/pending_order_sync.dart:60:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/supabase_campus_repository.dart:383:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/wishlist_repository.dart:27:7 • curly_braces_in_flow_control_structures
+   info • Statements in an if should be enclosed in a block. Try wrapping the statement in a block • lib/shared/repositories/wishlist_repository.dart:31:13 • curly_braces_in_flow_control_structures
+
+28 issues found. (ran in 2.6s)
+[5/8] Running tests...
+00:00 +0: loading /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart
+00:00 +0: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: recognizes Tamil and Tanglish student catalog and print intents
+00:00 +1: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: never mutates a cart from an add command without item selection
+00:00 +2: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: checkout and cancellation always require a separate review
+00:00 +3: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: owner commands stay on owner routes
+00:00 +4: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: delivery mutations require review and use the partner route
+00:00 +5: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: owner and admin mutations require review before entering management screens
+00:00 +6: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: student cannot use admin or delivery commands
+00:00 +7: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification creates and copies notification correctly
+00:00 +8: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine initializes with default time-based suggestion
+00:00 +9: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +10: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: operation survives a new queue/store instance with request identity intact
+00:00 +11: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: reusing an idempotency key cannot enqueue a different request
+00:00 +12: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: transient failure backs off and retries the same request before confirmation
+00:00 +13: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: permanent server rejection is preserved without automatic or manual retry
+00:00 +14: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: a permanent rejection during synchronization becomes a terminal failed record
+00:00 +15: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: concurrent retries share one in-flight server submission
+00:00 +16: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: an operation left processing by app shutdown is recovered for idempotent retry
+00:00 +17: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: sync only submits the currently authenticated student operations
+00:00 +18: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:00 +19: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:00 +20: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:00 +21: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:00 +22: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:00 +23: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:00 +24: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:00 +25: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:00 +26: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:00 +27: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows unread notifications and marks selected item as read
+00:01 +28: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing entity reference remains unread
+00:01 +29: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:01 +30: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +31: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +32: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +33: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +34: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +35: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +36: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +37: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +38: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +39: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +40: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +41: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +42: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +43: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +44: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +45: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +46: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +47: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +48: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +49: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:01 +50: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +51: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +52: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +53: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +54: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +55: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +56: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +57: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +58: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +59: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo checkout creates a local unpaid order for the cart shop
+00:02 +60: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo checkout rejects a cart whose item belongs to another shop
+00:02 +61: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo orders are cleared when the demo identity is reset
+00:02 +62: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity new app sessions do not show a fabricated order
+00:02 +63: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity checkout idempotency key is reused for retries and changes after cart edits
+00:02 +64: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity checkout idempotency key is reused for retries and changes after cart edits
+00:02 +65: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity checkout idempotency key is reused for retries and changes after cart edits
+00:02 +66: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity checkout idempotency key is reused for retries and changes after cart edits
+00:02 +67: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity checkout idempotency key is reused for retries and changes after cart edits
+00:02 +68: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_auth_test.dart: KIOT student demo identity login persists a student-only session and logout clears it
+00:02 +69: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity cart rejects invalid quantity and unavailable products without mutation
+00:02 +70: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity cart quantity edits target one option and enforce the server limit
+00:02 +71: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:02 +72: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:02 +73: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:02 +74: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:02 +75: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:02 +76: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:02 +77: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:02 +78: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +79: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +80: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +81: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +82: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +83: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +84: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student center shows linked receipt and issues an expiring identity QR
+00:03 +85: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student center shows linked receipt and issues an expiring identity QR
+00:03 +86: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student center shows linked receipt and issues an expiring identity QR
+00:03 +87: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: partner approval requires confirmation and server response
+00:03 +88: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +89: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +90: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +91: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +92: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +93: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +94: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +95: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:03 +96: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:04 +97: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:04 +98: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:04 +99: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:04 +100: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/luxe_suite_extension_test.dart: Luxe Component Suite Extension Tests LuxeTextField accepts user text input
+00:04 +101: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +102: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +103: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +104: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +105: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +106: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +107: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +108: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +109: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +110: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +111: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:04 +112: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_inventory_repository_test.dart: Inventory response validation parses stock and detects low stock
+00:04 +113: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: student submits a PDF and follows the server job reference
+00:04 +114: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: student submits a PDF and follows the server job reference
+00:04 +115: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: student submits a PDF and follows the server job reference
+00:04 +116: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: student submits a PDF and follows the server job reference
+00:04 +117: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: student submits a PDF and follows the server job reference
+00:04 +118: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:04 +119: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:04 +120: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:04 +121: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:04 +122: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:04 +123: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:05 +124: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:05 +125: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:05 +126: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:05 +127: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:05 +128: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:05 +129: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:05 +130: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:05 +131: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:05 +132: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:05 +133: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:06 +134: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: demo order details never claim shop or server confirmation
+00:06 +135: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: demo order details never claim shop or server confirmation
+00:06 +136: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests ShopDetailScreen renders all 5 stalls without crash
+00:07 +137: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +138: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +139: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +140: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +141: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +142: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +143: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +144: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +145: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +146: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +147: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +148: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:07 +149: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:08 +150: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:08 +151: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +152: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +153: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +154: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +155: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +156: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +157: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +158: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +159: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: refresh failure preserves last confirmed order and retry recovers
+00:08 +160: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: owner queue is limited to the assigned shop and shows actions
+00:08 +161: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: owner queue is limited to the assigned shop and shows actions
+00:08 +162: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: missing or inaccessible order uses a non-disclosing state
+00:08 +163: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student searches the complete history and moves between pages
+00:08 +164: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student searches the complete history and moves between pages
+00:08 +165: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student searches the complete history and moves between pages
+00:08 +166: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student searches the complete history and moves between pages
+00:08 +167: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student searches the complete history and moves between pages
+00:08 +168: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: reorder uses fresh prices and requires explicit unavailable removal
+00:08 +169: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: reorder uses fresh prices and requires explicit unavailable removal
+00:08 +170: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: shop status update returns through the repository and refreshes the queue
+00:09 +171: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: rejecting a Xerox job requires a reason and records it
+00:09 +172: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:09 +173: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:09 +174: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:09 +175: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:09 +176: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:09 +177: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:09 +178: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +179: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +180: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +181: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +182: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +183: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +184: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +185: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:10 +186: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: protected dashboard stays hidden while session restoration is pending
+00:10 +187: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: protected dashboard stays hidden while session restoration is pending
+00:10 +188: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:10 +189: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:10 +190: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:10 +191: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:10 +192: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:10 +193: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:10 +194: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:11 +195: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:11 +196: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:11 +197: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:11 +198: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:11 +199: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:11 +200: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:11 +201: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +202: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +203: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +204: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +205: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +206: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +207: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +208: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +209: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +210: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +211: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +212: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +213: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +214: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +215: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +216: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +217: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +218: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +219: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +220: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +221: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: text input remains enabled when speech initialization fails
+00:13 +222: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: dispose invalidates pending recognition callbacks
+00:13 +223: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +224: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +225: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +226: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +227: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +228: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +229: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +230: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: recognition permission errors are surfaced with a text fallback
+00:13 +231: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: rejects malformed or incomplete server token responses
+00:13 +232: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: Tanglish recognition prefers an installed Indian English locale
+00:13 +233: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: uninstalled Tamil speech reports a recoverable error
+00:13 +234: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: speech output can be stopped and handles an unavailable TTS engine
+00:13 +235: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: story records dates honestly and answers developer and duration questions
+00:13 +236: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: story transcript exposes on-demand narration and playback controls
+00:13 +237: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: story transcript exposes on-demand narration and playback controls
+00:13 +238: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: story transcript exposes on-demand narration and playback controls
+00:13 +239: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: rejects non-delivery, wrong-shop and unauthorized offers
+00:13 +240: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: prevents duplicate offers for the same active order
+00:13 +241: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: cancelled assignment is safely reopened with the same order identity
+00:13 +242: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: availability and approval are required before accepting
+00:13 +243: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: only one concurrent partner can claim an offer
+00:13 +244: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: shop listing is scoped to its owner
+00:13 +245: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: partner decline hides offer only for that partner and records history
+00:13 +246: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: pickup and delivery require assignment, order and confirmation code
+00:13 +247: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: shop can reassign before pickup but not after pickup
+00:13 +248: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: assignment serialization preserves workflow history
+00:13 +249: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy requires at least twelve characters
+00:13 +250: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy requires mixed case, a number, and a symbol
+00:13 +251: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy accepts a strong twelve character password
+00:13 +252: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy allows only valid KIOT college email addresses
+00:13 +253: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy validates backend build configuration without exposing credentials
+00:13 +254: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy invalid signup email is rejected before backend availability is checked
+00:13 +255: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy missing backend configuration is surfaced for valid signup input
+00:13 +256: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy duplicate signup errors offer sign in and password recovery
+00:13 +257: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy distinguishes invalid credentials from network failure
+00:13 +258: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: profile input policy requires a non-empty full name
+00:13 +259: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: profile input policy accepts an empty optional phone and validates supplied phone numbers
+00:14 +260: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: cart serialization preserves shop, option, quantity and retry key
+00:14 +261: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: delayed restore never overwrites cart edits made after startup
+00:14 +262: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: clear persists and failed writes can be retried
+00:14 +263: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: restored cart rejects corrupt quantities and cross-shop lines
+00:15 +264: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: renders search field and initial guidance message
+00:15 +265: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: filters items by query text, shows owning shop and price
+00:15 +266: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: clear search button resets query
+00:15 +267: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: availability, vegetarian and max price filters work properly
+00:15 +268: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: prevents adding sample fixture item or closed shop item to cart
+00:15 +269: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +270: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +271: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +272: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +273: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +274: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +275: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +276: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:16 +277: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: handles error state and retry action
+00:16 +278: All tests passed!
+[6/8] Checking video and image assets...
+lib/core/theme/app_typography.dart:15:  // 1. Display Serif Titles (For Splash, Hero sections & Brand Statements)
+lib/core/router/app_router.dart:7:import '../../features/splash/splash_screen.dart';
+lib/core/router/app_router.dart:39:  static const String splash = '/';
+lib/core/router/app_router.dart:87:    initialLocation: AppRoutes.splash,
+lib/core/router/app_router.dart:92:        path: AppRoutes.splash,
+lib/core/router/app_router.dart:93:        builder: (context, state) => SplashScreen(
+lib/core/router/app_router.dart:518:      location == AppRoutes.splash ||
+lib/features/home/student_home_screen.dart:137:                      // Mini Crown Emblem with Hero Handoff from Splash
+lib/features/splash/splash_screen.dart:9:class SplashScreen extends ConsumerStatefulWidget {
+lib/features/splash/splash_screen.dart:12:  const SplashScreen({super.key, this.onAnimationComplete});
+lib/features/splash/splash_screen.dart:15:  ConsumerState<SplashScreen> createState() => _SplashScreenState();
+lib/features/splash/splash_screen.dart:18:class _SplashScreenState extends ConsumerState<SplashScreen>
+lib/features/onboarding/onboarding_screen.dart:50:      illustrationUrl: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80',
+lib/features/onboarding/onboarding_screen.dart:57:      illustrationUrl: 'https://images.unsplash.com/photo-1568667256549-094345857637?w=800&q=80',
+lib/features/onboarding/onboarding_screen.dart:64:      illustrationUrl: 'https://images.unsplash.com/photo-1526367790999-0150786686a2?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:21:      bannerUrl: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:34:      bannerUrl: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:47:      bannerUrl: 'https://images.unsplash.com/photo-1568667256549-094345857637?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:66:      bannerUrl: 'https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:79:      bannerUrl: 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:100:      imageUrl: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:113:      imageUrl: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:126:      imageUrl: 'https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:139:      imageUrl: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:152:      imageUrl: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:167:      imageUrl: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:180:      imageUrl: 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:193:      imageUrl: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:208:      imageUrl: 'https://images.unsplash.com/photo-1568667256549-094345857637?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:229:      imageUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:242:      imageUrl: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:255:      imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:270:      imageUrl: 'https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:283:      imageUrl: 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:296:      imageUrl: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:311:      imageUrl: 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:324:      imageUrl: 'https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:338:      imageUrl: 'https://images.unsplash.com/photo-1585336261026-77884ff36662?w=600&q=80',
+[7/8] Checking registered routes...
+lib/core/services/supabase_auth_service.dart:129:  /// Lets GoRouter re-check access when Supabase restores, refreshes or ends a session.
+lib/core/router/app_router.dart:82:/// Global GoRouter Provider with role-based routing & custom page transitions
+lib/core/router/app_router.dart:83:final appRouterProvider = Provider<GoRouter>((ref) {
+lib/core/router/app_router.dart:86:  final router = GoRouter(
+lib/core/router/app_router.dart:90:    routes: [
+lib/core/router/app_router.dart:91:      GoRoute(
+lib/core/router/app_router.dart:106:      GoRoute(
+lib/core/router/app_router.dart:122:      GoRoute(
+lib/core/router/app_router.dart:138:      GoRoute(
+lib/core/router/app_router.dart:165:      GoRoute(
+lib/core/router/app_router.dart:169:      GoRoute(
+lib/core/router/app_router.dart:174:      GoRoute(
+lib/core/router/app_router.dart:190:      GoRoute(
+lib/core/router/app_router.dart:202:      GoRoute(
+lib/core/router/app_router.dart:224:      GoRoute(
+lib/core/router/app_router.dart:246:      GoRoute(
+lib/core/router/app_router.dart:255:      GoRoute(
+lib/core/router/app_router.dart:271:      GoRoute(
+lib/core/router/app_router.dart:289:      GoRoute(
+lib/core/router/app_router.dart:305:      GoRoute(
+lib/core/router/app_router.dart:321:      GoRoute(
+lib/core/router/app_router.dart:337:      GoRoute(
+lib/core/router/app_router.dart:353:      GoRoute(
+lib/core/router/app_router.dart:370:      GoRoute(
+lib/core/router/app_router.dart:386:      GoRoute(
+lib/core/router/app_router.dart:408:      GoRoute(
+lib/core/router/app_router.dart:424:      GoRoute(
+lib/core/router/app_router.dart:440:      GoRoute(
+lib/core/router/app_router.dart:444:      GoRoute(
+lib/core/router/app_router.dart:448:      GoRoute(
+lib/core/router/app_router.dart:454:      GoRoute(
+lib/core/router/app_router.dart:458:      GoRoute(
+lib/core/router/app_router.dart:462:      GoRoute(
+lib/core/router/app_router.dart:466:      GoRoute(
+lib/core/router/app_router.dart:470:      GoRoute(
+lib/core/router/app_router.dart:474:      GoRoute(
+lib/core/router/app_router.dart:478:      GoRoute(
+lib/core/router/app_router.dart:482:      GoRoute(
+lib/core/router/app_router.dart:486:      GoRoute(
+lib/features/ai_assistant/kscos_story_content.dart:123:        'Riverpod manages application state and dependencies, while GoRouter connects screens and applies role-aware navigation.',
+[8/8] Building APK...
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): flutter_tts
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleDebug'...                             12.2s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+========== FINAL STATUS ==========
+total 580784
+-rw-r--r--@ 1 sudharsanh  staff   199M Dec  2 20:45 app-debug.apk
+-rw-r--r--@ 1 sudharsanh  staff    40B Dec  2 20:45 app-debug.apk.sha1
+-rw-r--r--@ 1 sudharsanh  staff    76M Dec  2 17:38 app-release.apk
+-rw-r--r--@ 1 sudharsanh  staff    40B Dec  2 17:38 app-release.apk.sha1
+REPORT: KSCOS_BASH_AUDIT_20261202_204425.txt
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedcd ~/Documents/FlutterProjects/kscos_canteen && {
+> export PATH="$HOME/develop/flutter/bin:$HOME/Library/Android/sdk/platform-tools:$PATH"
+> LOG="KSCOS_FINAL_VERIFY_$(date +%Y%m%d_%H%M%S).txt"
+> exec > >(tee "$LOG") 2>&1
+> 
+> echo "===== KSCOS FINAL VERIFICATION ====="
+> 
+> echo "1. Applying available safe Dart fixes..."
+> dart fix --apply
+> 
+> echo "2. Formatting..."
+> dart format lib test
+> 
+> echo "3. Analyzing..."
+> flutter analyze
+> 
+> echo "4. Running all tests..."
+> flutter test
+> 
+> echo "5. Checking whitespace and patch integrity..."
+> git diff --check
+> 
+> echo "6. Building fresh debug APK..."
+> flutter build apk --debug
+> 
+> echo "7. Building fresh release APK..."
+> flutter build apk --release
+> 
+> echo "8. Checking intro video assets..."
+> find assets -type f \( -iname '*.mp4' -o -iname '*.mov' -o -iname '*.webm' -o -iname '*.m4v' \) 2>/dev/null
+> 
+> echo "9. Checking modified files..."
+> git status --short
+> git diff --stat
+> 
+> echo "10. APK output..."
+> ls -lh build/app/outputs/flutter-apk/
+> 
+> echo "===== REPORT: $LOG ====="
+> }
+]1341;command_started;command=6364207e2f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e===== KSCOS FINAL VERIFICATION =====
+1. Applying available safe Dart fixes...
+Computing fixes in kscos_canteen...
+Applying fixes...
+
+lib/core/services/account_profile_service.dart
+  curly_braces_in_flow_control_structures - 3 fixes
+
+lib/features/account/profile_screen.dart
+  curly_braces_in_flow_control_structures - 3 fixes
+
+lib/features/ai_assistant/ai_assistant_screen.dart
+  curly_braces_in_flow_control_structures - 6 fixes
+
+lib/features/shop/shop_detail_screen.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/shared/models/order_submission.dart
+  curly_braces_in_flow_control_structures - 2 fixes
+
+lib/shared/models/pickup_qr_preview.dart
+  curly_braces_in_flow_control_structures - 2 fixes
+
+lib/shared/repositories/cart_persistence.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/shared/repositories/catalog_cache.dart
+  curly_braces_in_flow_control_structures - 2 fixes
+
+lib/shared/repositories/catalog_search.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/shared/repositories/delivery_assignment_repository.dart
+  curly_braces_in_flow_control_structures - 3 fixes
+
+lib/shared/repositories/pending_order_sync.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/shared/repositories/supabase_campus_repository.dart
+  curly_braces_in_flow_control_structures - 1 fix
+
+lib/shared/repositories/wishlist_repository.dart
+  curly_braces_in_flow_control_structures - 2 fixes
+
+28 fixes made in 13 files.
+2. Formatting...
+Formatted 159 files (0 changed) in 0.56 seconds.
+3. Analyzing...
+Analyzing kscos_canteen...                                      
+No issues found! (ran in 1.5s)
+4. Running all tests...
+00:00 +0: loading /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart
+00:00 +0: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification creates and copies notification correctly
+00:00 +1: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: recognizes Tamil and Tanglish student catalog and print intents
+00:00 +2: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_command_router_test.dart: recognizes Tamil and Tanglish student catalog and print intents
+00:00 +3: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +4: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +5: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +6: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +7: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +8: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +9: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_repository_test.dart: CampusNotification notification engine adds, marks read, and clears notifications
+00:00 +10: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: operation survives a new queue/store instance with request identity intact
+00:00 +11: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: reusing an idempotency key cannot enqueue a different request
+00:00 +12: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: transient failure backs off and retries the same request before confirmation
+00:00 +13: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: permanent server rejection is preserved without automatic or manual retry
+00:00 +14: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: a permanent rejection during synchronization becomes a terminal failed record
+00:00 +15: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: concurrent retries share one in-flight server submission
+00:00 +16: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: an operation left processing by app shutdown is recovered for idempotent retry
+00:00 +17: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/pending_order_queue_test.dart: sync only submits the currently authenticated student operations
+00:00 +18: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:00 +19: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:00 +20: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:00 +21: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing notification service is not presented as empty
+00:01 +22: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:01 +23: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:01 +24: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:01 +25: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:01 +26: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows an empty state when the recipient has no notifications
+00:01 +27: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: shows unread notifications and marks selected item as read
+00:01 +28: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: missing entity reference remains unread
+00:01 +29: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_submission_test.dart: OrderSubmissionRequest serializes only server-verifiable identifiers, quantities and options
+00:01 +30: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:01 +31: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:01 +32: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:01 +33: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:01 +34: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +35: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +36: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +37: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +38: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +39: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +40: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +41: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/notification_center_screen_test.dart: read update failure keeps notification unread after navigation
+00:02 +42: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +43: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +44: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +45: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +46: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +47: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +48: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +49: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +50: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: search filters current page and next loads the next server page
+00:02 +51: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +52: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +53: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +54: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:02 +55: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:03 +56: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/inventory_movement_history_sheet_test.dart: movement history exposes retry after repository failure
+00:03 +57: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo cart uses a separate persistent key from a live student cart
+00:03 +58: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo catalog isolates all five shops and their own products
+00:03 +59: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo checkout creates a local unpaid order for the cart shop
+00:03 +60: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo checkout rejects a cart whose item belongs to another shop
+00:03 +61: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_store_test.dart: demo orders are cleared when the demo identity is reset
+00:03 +62: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_auth_test.dart: demo build configuration disabled unless explicitly enabled
+00:03 +63: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_auth_test.dart: demo build configuration release builds cannot enable demo authentication
+00:03 +64: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_auth_test.dart: KIOT student demo identity normalizes and validates KIOT email addresses
+00:03 +65: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_auth_test.dart: KIOT student demo identity demo entry clears a stale Supabase session locally without network logout
+00:03 +66: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_demo_auth_test.dart: KIOT student demo identity login persists a student-only session and logout clears it
+00:03 +67: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity new app sessions do not show a fabricated order
+00:03 +68: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity checkout idempotency key is reused for retries and changes after cart edits
+00:03 +69: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity cart rejects invalid quantity and unavailable products without mutation
+00:03 +70: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_integrity_test.dart: order state integrity cart quantity edits target one option and enforce the server limit
+00:03 +71: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +72: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +73: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +74: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +75: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +76: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +77: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:03 +78: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:04 +79: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:04 +80: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:04 +81: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:04 +82: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:04 +83: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: rejects an external owner email before calling invitation service
+00:04 +84: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student center shows linked receipt and issues an expiring identity QR
+00:04 +85: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student center shows linked receipt and issues an expiring identity QR
+00:04 +86: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student center shows linked receipt and issues an expiring identity QR
+00:04 +87: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/admin_identity_management_screen_test.dart: partner approval requires confirmation and server response
+00:04 +88: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:04 +89: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:04 +90: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:05 +91: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:05 +92: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:05 +93: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:05 +94: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:05 +95: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:05 +96: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_center_sheet_test.dart: student history paginates exactly and filters with recoverable empty state
+00:05 +97: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/luxe_suite_extension_test.dart: Luxe Component Suite Extension Tests LuxeDialog renders title, message and primary button
+00:05 +98: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/luxe_suite_extension_test.dart: Luxe Component Suite Extension Tests LuxeDialog renders title, message and primary button
+00:05 +99: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:05 +100: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +101: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +102: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +103: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +104: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +105: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +106: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +107: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +108: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +109: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +110: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +111: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +112: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +113: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +114: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +115: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: price is labelled as estimate and page-count limit disclosed
+00:06 +116: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_wizard_screen_test.dart: submission without a valid document does not proceed
+00:06 +117: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:06 +118: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +119: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +120: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +121: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +122: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +123: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +124: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +125: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/checkout_coupon_test.dart: coupon entry never discounts the client checkout estimate
+00:07 +126: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:08 +127: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests XeroxWizardScreen renders and updates options
+00:08 +128: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/creator_portfolio_link_test.dart: opens the verified creator portfolio deployment
+00:08 +129: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/creator_portfolio_link_test.dart: opens the verified creator portfolio deployment
+00:08 +130: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/creator_portfolio_link_test.dart: opens the verified creator portfolio deployment
+00:08 +131: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/creator_portfolio_link_test.dart: opens the verified creator portfolio deployment
+00:08 +132: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/creator_portfolio_link_test.dart: opens the verified creator portfolio deployment
+00:08 +133: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: demo order details never claim shop or server confirmation
+00:08 +134: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: demo order details never claim shop or server confirmation
+00:08 +135: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: demo order details never claim shop or server confirmation
+00:08 +136: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/shop_and_xerox_test.dart: Milestones 3 & 4: Shop Detail and Xerox Wizard Tests ShopDetailScreen renders all 5 stalls without crash
+00:08 +137: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: order deep link shows only the requested authoritative order
+00:08 +138: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: order deep link shows only the requested authoritative order
+00:08 +139: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/order_detail_reorder_screen_test.dart: order deep link shows only the requested authoritative order
+00:08 +140: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:08 +141: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +142: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +143: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +144: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +145: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +146: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +147: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +148: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +149: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +150: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +151: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +152: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +153: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +154: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +155: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +156: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +157: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +158: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +159: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +160: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student history renders repository jobs and job details
+00:09 +161: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/widget_test.dart: KSCOS brand identity and splash smoke test
+00:09 +162: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/widget_test.dart: KSCOS brand identity and splash smoke test
+00:09 +163: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/widget_test.dart: KSCOS brand identity and splash smoke test
+00:09 +164: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student without jobs gets an honest empty state
+00:09 +165: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: owner queue is limited to the assigned shop and shows actions
+00:10 +166: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: owner queue is limited to the assigned shop and shows actions
+00:10 +167: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: owner queue is limited to the assigned shop and shows actions
+00:10 +168: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: owner queue is limited to the assigned shop and shows actions
+00:10 +169: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: student searches the complete history and moves between pages
+00:10 +170: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/xerox_job_screens_test.dart: shop status update returns through the repository and refreshes the queue
+00:10 +171: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +172: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +173: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +174: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +175: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +176: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +177: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:10 +178: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: email callbacks open their public confirmation and reset routes
+00:11 +179: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/onboarding_test.dart: Onboarding walkthrough render and navigation test
+00:11 +180: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:11 +181: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:11 +182: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:11 +183: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:11 +184: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:11 +185: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:11 +186: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/splash_and_router_test.dart: Milestone 2: Splash & Onboarding Persistence Tests Splash screen reveals brand elements and triggers callback on completion
+00:11 +187: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: logged-out deep links resolve to login before protected content
+00:11 +188: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: logged-out deep links resolve to login before protected content
+00:11 +189: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/mandatory_auth_routing_test.dart: wrong role cannot open admin and deep link routes
+00:11 +190: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:11 +191: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:11 +192: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:11 +193: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:11 +194: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:11 +195: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests RoleSelectionScreen renders all campus portals
+00:12 +196: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +197: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +198: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +199: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +200: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +201: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +202: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +203: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +204: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +205: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: older refresh response cannot replace a newer partner snapshot
+00:12 +206: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +207: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +208: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +209: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +210: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +211: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +212: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +213: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:12 +214: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: backgrounding assistant cancels listening and speech
+00:13 +215: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_screen_test.dart: partner confirms acceptance before an offer leaves availability
+00:13 +216: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests PosBillingScreen renders counter POS layout
+00:13 +217: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: text input remains enabled when speech initialization fails
+00:13 +218: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: text input remains enabled when speech initialization fails
+00:13 +219: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: text input remains enabled when speech initialization fails
+00:13 +220: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +221: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +222: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +223: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +224: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +225: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +226: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +227: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +228: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +229: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +230: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +231: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +232: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/all_modules_test.dart: KSCOS Full Application Modules Integration Tests OrderTrackingScreen does not seed a fake order or QR pass
+00:13 +233: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: story transcript exposes on-demand narration and playback controls
+00:13 +234: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/assistant_voice_service_test.dart: story transcript exposes on-demand narration and playback controls
+00:13 +235: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: accepts a correctly formed short-lived claim token
+00:13 +236: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/student_counter_claim_token_test.dart: rejects malformed or incomplete server token responses
+00:14 +237: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/counter_transaction_test.dart: parses a shop-scoped cash transaction and its receipt lines
+00:14 +238: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/counter_transaction_test.dart: parses redemption state and rejects malformed/private data
+00:14 +239: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: rejects non-delivery, wrong-shop and unauthorized offers
+00:14 +240: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: prevents duplicate offers for the same active order
+00:14 +241: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: cancelled assignment is safely reopened with the same order identity
+00:14 +242: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: availability and approval are required before accepting
+00:14 +243: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: only one concurrent partner can claim an offer
+00:14 +244: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: shop listing is scoped to its owner
+00:14 +245: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: partner decline hides offer only for that partner and records history
+00:14 +246: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: pickup and delivery require assignment, order and confirmation code
+00:14 +247: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: shop can reassign before pickup but not after pickup
+00:14 +248: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/delivery_assignment_repository_test.dart: assignment serialization preserves workflow history
+00:14 +249: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: cart serialization preserves shop, option, quantity and retry key
+00:14 +250: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: delayed restore never overwrites cart edits made after startup
+00:14 +251: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: clear persists and failed writes can be retried
+00:14 +252: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/cart_persistence_test.dart: restored cart rejects corrupt quantities and cross-shop lines
+00:14 +253: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy requires at least twelve characters
+00:14 +254: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy requires mixed case, a number, and a symbol
+00:14 +255: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy accepts a strong twelve character password
+00:14 +256: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy allows only valid KIOT college email addresses
+00:14 +257: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy validates backend build configuration without exposing credentials
+00:14 +258: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy invalid signup email is rejected before backend availability is checked
+00:14 +259: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy missing backend configuration is surfaced for valid signup input
+00:14 +260: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy duplicate signup errors offer sign in and password recovery
+00:14 +261: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: student account password policy distinguishes invalid credentials from network failure
+00:14 +262: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: profile input policy requires a non-empty full name
+00:14 +263: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/account_password_test.dart: profile input policy accepts an empty optional phone and validates supplied phone numbers
+00:14 +264: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_demo_mode_test.dart: owner local demo access policy is disabled by default when build opt-in is false
+00:14 +265: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_demo_mode_test.dart: owner local demo access policy never enables an owner demo authentication session
+00:14 +266: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_demo_mode_test.dart: cannot start a demo session when the build flag is absent
+00:14 +267: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_demo_mode_test.dart: isolated owner demo store seeds local shop data and resets it on logout
+00:14 +268: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_demo_mode_test.dart: isolated owner demo store counter sales update only the local demo revenue and stock
+00:14 +269: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_demo_mode_test.dart: isolated owner demo store demo POS refuses quantities above local stock
+00:14 +270: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/owner_demo_mode_test.dart: isolated owner demo store demo order and inventory edits stay in the local store
+00:15 +271: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: renders search field and initial guidance message
+00:15 +272: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: filters items by query text, shows owning shop and price
+00:15 +273: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: clear search button resets query
+00:15 +274: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: availability, vegetarian and max price filters work properly
+00:15 +275: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: prevents adding sample fixture item or closed shop item to cart
+00:15 +276: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: adds orderable item to cart with correct shop identity
+00:15 +277: /Users/sudharsanh/Documents/FlutterProjects/kscos_canteen/test/smart_search_sheet_test.dart: handles error state and retry action
+00:15 +278: All tests passed!
+5. Checking whitespace and patch integrity...
+6. Building fresh debug APK...
+Running Gradle task 'assembleDebug'...                          
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): flutter_tts
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Running Gradle task 'assembleDebug'...                             10.0s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+7. Building fresh release APK...
+Running Gradle task 'assembleRelease'...                        
+WARNING: Your app uses the following plugins that apply Kotlin Gradle Plugin (KGP): flutter_tts
+Future versions of Flutter will fail to build if your app uses plugins that apply KGP.
+
+Please check the changelogs of these plugins and upgrade to a version that supports Built-in Kotlin.
+If no such version exists, report the issue to the plugin. If necessary, here is a guide on filing
+an issue against a plugin: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-app-developers#report-incompatible-kotlin-gradle-plugin-usage-to-plugin-authors
+
+If you are a plugin author, please migrate your plugin to Built-in Kotlin using this guide: https://docs.flutter.dev/release/breaking-changes/migrate-to-built-in-kotlin/for-plugin-authors
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 848 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 24268 bytes (98.5% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Running Gradle task 'assembleRelease'...                           27.1s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (79.2MB)
+8. Checking intro video assets...
+9. Checking modified files...
+ M .metadata
+ M analysis_options.yaml
+ M android/app/src/main/AndroidManifest.xml
+ M android/app/src/main/res/drawable-v21/launch_background.xml
+ M android/app/src/main/res/drawable/launch_background.xml
+ M android/app/src/main/res/values-night/styles.xml
+ M android/app/src/main/res/values/styles.xml
+ M ios/Runner/Base.lproj/LaunchScreen.storyboard
+ M ios/Runner/Info.plist
+ M lib/main.dart
+ M pubspec.lock
+ M pubspec.yaml
+AM test/student_counter_claim_token_test.dart
+ M test/widget_test.dart
+?? ARCHITECTURE.md
+?? BUILD_PROGRESS.md
+?? BUILD_STATUS.md
+?? CAMPUS_PILOT_CHECKLIST.md
+?? DATABASE_SETUP.md
+?? DATASET_RESEARCH.md
+?? DEPLOYMENT_GUIDE.md
+?? DESIGN_SYSTEM.md
+?? FEATURE_COMPLETION_MATRIX.md
+?? FINAL_ACCEPTANCE_REPORT.md
+?? FINAL_IMPLEMENTATION_REPORT.md
+?? FINAL_RELEASE_STATUS.md
+?? HANDOFF_NEXT_SESSION.md
+?? HARDWARE_TEST_REPORT.md
+?? IMPLEMENTATION_PLAN.md
+?? KSCOS_BASH_AUDIT_20261202_204425.txt
+?? KSCOS_FINAL_VERIFY_20261202_204902.txt
+?? LIVE_BACKEND_TEST_REPORT.md
+?? PERFORMANCE_AUDIT.md
+?? PERFORMANCE_FINAL_REPORT.md
+?? PHASE_3_IMPLEMENTATION_REPORT.md
+?? PHASE_3_RECOVERY_REPORT.md
+?? PHASE_4_COMPLETION_REPORT.md
+?? PHASE_5_COMPLETION_REPORT.md
+?? PHASE_6_FINAL_COMPLETION_REPORT.md
+?? PRODUCTION_READINESS_AUDIT.md
+?? PROJECT_AUDIT.md
+?? REAL_BACKEND_VERIFICATION.md
+?? REFERENCE_APP_RESEARCH.md
+?? RELEASE_CHECKLIST.md
+?? REMAINING_WORK.md
+?? RESEARCH_NOTES.md
+?? RESUME_STATUS.md
+?? ROLE_AUTHENTICATION_REPORT.md
+?? SECURITY_AUDIT.md
+?? SECURITY_FINAL_REPORT.md
+?? TEST_EVIDENCE.md
+?? WEB_DEPLOYMENT_GUIDE.md
+?? android/app/src/main/res/drawable/kscos_splash_icon.xml
+?? android/app/src/main/res/values-v31/
+?? android/app/src/main/res/values/colors.xml
+?? devtools_options.yaml
+?? lib/core/
+?? lib/features/
+?? lib/shared/
+?? reports/
+?? supabase/
+?? test/account_password_test.dart
+?? test/admin_identity_management_screen_test.dart
+?? test/admin_identity_repository_test.dart
+?? test/admin_repository_test.dart
+?? test/all_modules_test.dart
+?? test/assistant_command_router_test.dart
+?? test/assistant_voice_service_test.dart
+?? test/auth_session_source_test.dart
+?? test/cart_atomic_batch_test.dart
+?? test/cart_persistence_test.dart
+?? test/catalog_cache_test.dart
+?? test/catalog_search_test.dart
+?? test/checkout_coupon_test.dart
+?? test/counter_sale_receipt_test.dart
+?? test/counter_transaction_test.dart
+?? test/creator_portfolio_link_test.dart
+?? test/delivery_assignment_repository_test.dart
+?? test/delivery_screen_test.dart
+?? test/inventory_movement_history_sheet_test.dart
+?? test/luxe_components_test.dart
+?? test/luxe_suite_extension_test.dart
+?? test/mandatory_auth_routing_test.dart
+?? test/notification_center_screen_test.dart
+?? test/notification_repository_test.dart
+?? test/onboarding_test.dart
+?? test/order_detail_reorder_screen_test.dart
+?? test/order_integrity_test.dart
+?? test/order_pickup_pass_test.dart
+?? test/order_refund_workflow_test.dart
+?? test/order_submission_test.dart
+?? test/order_workflow_policy_test.dart
+?? test/owner_demo_mode_test.dart
+?? test/owner_financial_summary_test.dart
+?? test/owner_inventory_repository_test.dart
+?? test/pending_order_queue_test.dart
+?? test/pickup_qr_preview_test.dart
+?? test/pickup_qr_token_test.dart
+?? test/production_readiness_test.dart
+?? test/reorder_workflow_test.dart
+?? test/server_page_loader_test.dart
+?? test/shop_and_xerox_test.dart
+?? test/smart_search_sheet_test.dart
+?? test/splash_and_router_test.dart
+?? test/student_counter_center_sheet_test.dart
+?? test/student_demo_auth_test.dart
+?? test/student_demo_login_screen_test.dart
+?? test/student_demo_store_test.dart
+?? test/supabase_integration_test.dart
+?? test/wishlist_repository_test.dart
+?? test/xerox_job_repository_test.dart
+?? test/xerox_job_screens_test.dart
+?? test/xerox_pdf_document_test.dart
+?? test/xerox_wizard_screen_test.dart
+?? web/
+ .metadata                                          |   3 +
+ analysis_options.yaml                              |   1 +
+ android/app/src/main/AndroidManifest.xml           |  18 +-
+ .../main/res/drawable-v21/launch_background.xml    |  12 +-
+ .../src/main/res/drawable/launch_background.xml    |  12 +-
+ android/app/src/main/res/values-night/styles.xml   |   2 +-
+ android/app/src/main/res/values/styles.xml         |   2 +-
+ ios/Runner/Base.lproj/LaunchScreen.storyboard      |   4 +-
+ ios/Runner/Info.plist                              |  15 ++
+ lib/main.dart                                      | 189 +++++++--------
+ pubspec.lock                                       | 266 ++++++++++++++++++++-
+ pubspec.yaml                                       |   7 +
+ test/student_counter_claim_token_test.dart         |   4 +-
+ test/widget_test.dart                              |  33 +--
+ 14 files changed, 415 insertions(+), 153 deletions(-)
+10. APK output...
+total 590096
+-rw-r--r--@ 1 sudharsanh  staff   199M Dec  2 20:49 app-debug.apk
+-rw-r--r--@ 1 sudharsanh  staff    40B Dec  2 20:49 app-debug.apk.sha1
+-rw-r--r--@ 1 sudharsanh  staff    76M Dec  2 20:50 app-release.apk
+-rw-r--r--@ 1 sudharsanh  staff    40B Dec  2 20:50 app-release.apk.sha1
+===== REPORT: KSCOS_FINAL_VERIFY_20261202_204902.txt =====
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedcd ~/Documents/FlutterProjects/kscos_canteen && {
+> export PATH="$HOME/develop/flutter/bin:$HOME/Library/Android/sdk/platform-tools:$PATH"
+> 
+> echo "===== KSCOS RELEASE DEVICE TEST ====="
+> 
+> echo "1. Connected Android devices:"
+> adb devices
+> 
+> echo ""
+> echo "2. APK details:"
+> ls -lh build/app/outputs/flutter-apk/app-release.apk
+> 
+> echo ""
+> echo "3. APK package information:"
+> $HOME/Library/Android/sdk/build-tools/$(ls "$HOME/Library/Android/sdk/build-tools" | sort -V | tail -1)/aapt dump badging build/app/outputs/flutter-apk/app-release.apk | head -20
+> 
+> echo ""
+> echo "4. Install release APK (requires connected device):"
+> adb install -r build/app/outputs/flutter-apk/app-release.apk
+> 
+> echo ""
+> echo "5. Launch package:"
+> adb shell monkey -p com.kiot.kscos -c android.intent.category.LAUNCHER 1
+> 
+> echo ""
+> echo "6. Recent app logs:"
+> adb logcat -d -t 500 | grep -iE "FATAL EXCEPTION|Flutter|KSCOS|Supabase" | tail -80
+> 
+> echo ""
+> echo "===== DEVICE TEST COMMANDS FINISHED ====="
+> }
+]1341;command_started;command=6364207e2f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e===== KSCOS RELEASE DEVICE TEST =====
+1. Connected Android devices:
+List of devices attached
+
+
+2. APK details:
+-rw-r--r--@ 1 sudharsanh  staff    76M Dec  2 20:50 build/app/outputs/flutter-apk/app-release.apk
+
+3. APK package information:
+package: name='com.chandraprakashcp2007.kscos_canteen' versionCode='1' versionName='1.0.0' platformBuildVersionName='17' platformBuildVersionCode='37' compileSdkVersion='37' compileSdkVersionCodename='17'
+sdkVersion:'24'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.RECORD_AUDIO'
+uses-permission: name='android.permission.CAMERA'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.POST_NOTIFICATIONS'
+uses-permission: name='android.permission.VIBRATE'
+uses-permission: name='com.google.android.c2dm.permission.RECEIVE'
+uses-permission: name='com.google.android.providers.gsf.permission.READ_GSERVICES'
+uses-permission: name='com.chandraprakashcp2007.kscos_canteen.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+application-label:'KSCOS Campus Super App'
+application-label-af:'KSCOS Campus Super App'
+application-label-am:'KSCOS Campus Super App'
+application-label-ar:'KSCOS Campus Super App'
+application-label-as:'KSCOS Campus Super App'
+application-label-az:'KSCOS Campus Super App'
+application-label-be:'KSCOS Campus Super App'
+
+4. Install release APK (requires connected device):
+adb: no devices/emulators found
+
+5. Launch package:
+adb: no devices/emulators found
+
+6. Recent app logs:
+- waiting for device -
+
+===== DEVICE TEST COMMANDS FINISHED =====
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedexport PATH="$HOME/Library/Android/sdk/platform-tools:$PATH"
+]1341;command_started;command=6578706f727420504154483d2224484f4d452f4c6962726172792f416e64726f69642f73646b2f706c6174666f726d2d746f6f6c733a245041544822]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb kill-server
+]1341;command_started;command=616462206b696c6c2d736572766572]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb start-server
+]1341;command_started;command=6164622073746172742d736572766572* daemon not running; starting now at tcp:5037
+* daemon started successfully
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "===== WIRELESS ANDROID CONNECTION ====="
+]1341;command_started;command=6563686f20223d3d3d3d3d20574952454c45535320414e44524f494420434f4e4e454354494f4e203d3d3d3d3d22===== WIRELESS ANDROID CONNECTION =====
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "Phone-la Developer options → Wireless debugging → Pair device with pairing code open pannu."
+]1341;command_started;command=6563686f202250686f6e652d6c6120446576656c6f706572206f7074696f6e7320e2869220576972656c65737320646562756767696e6720e2869220506169722064657669636520776974682070616972696e6720636f6465206f70656e2070616e6e752e22Phone-la Developer options → Wireless debugging → Pair device with pairing code open pannu.
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho ""
+]1341;command_started;command=6563686f202222
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedread -p "Enter pairing IP:PORT: " PAIR
+]1341;command_started;command=72656164202d702022456e7465722070616972696e672049503a504f52543a20222050414952Enter pairing IP:PORT: ]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb pair "$PAIR" "$CODE"
+]1341;command_started;command=61646220706169722022245041495222202224434f444522error: protocol fault (couldn't read status message): Undefined error: 0
+]1341;command_finished;exit_code=1;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho ""
+]1341;command_started;command=6563686f202222
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "Now phone-la Wireless debugging main screen-la IP address & PORT paaru."
+]1341;command_started;command=6563686f20224e6f772070686f6e652d6c6120576972656c65737320646562756767696e67206d61696e2073637265656e2d6c612049502061646472657373202620504f52542070616172752e22Now phone-la Wireless debugging main screen-la IP address & PORT paaru.
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedread -p "Enter connection IP:PORT: " CONNECT
+]1341;command_started;command=72656164202d702022456e74657220636f6e6e656374696f6e2049503a504f52543a202220434f4e4e454354Enter connection IP:PORT: ]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb connect "$CONNECT"
+]1341;command_started;command=61646220636f6e6e656374202224434f4e4e45435422empty address
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho ""
+]1341;command_started;command=6563686f202222
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb devices
+]1341;command_started;command=6164622064657669636573List of devices attached
+adb-d9fe87c4-1rmkck._adb-tls-connect._tcp	device
+
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedcd ~/Documents/FlutterProjects/kscos_canteen && export PATH="$HOME/develop/flutter/bin:$HOME/Library/Android/sdk/platform-tools:$PATH" && echo "===== WIRELESS DEVICE =====" && a db devices -l && echo "" && echo "===== DEVICE INFO =====" && adb shell getprop ro.product.model && echo "" && echo "===== INSTALL KSCOS RELEASE APK =====" && adb install -r build/app/outputs/flutter-apk/app -release.apk && echo "" && echo "===== INSTALL COMPLETE ====="
+]1341;command_started;command=6364207e2f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e===== WIRELESS DEVICE =====
+List of devices attached
+adb-d9fe87c4-1rmkck._adb-tls-connect._tcp device product:2023T model:V2022 device:2023 transport_id:1
+
+
+===== DEVICE INFO =====
+V2022
+
+===== INSTALL KSCOS RELEASE APK =====
+Performing Streamed Install
+Success
+
+===== INSTALL COMPLETE =====
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb devices
+]1341;command_started;command=6164622064657669636573List of devices attached
+adb-d9fe87c4-1rmkck._adb-tls-connect._tcp	device
+
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb shell pm list packages | grep -i kscos
+]1341;command_started;command=616462207368656c6c20706d206c697374207061636b61676573package:com.chandraprakashcp2007.kscos_canteen
+package:com.example.kscos
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedadb shell monkey -p com.chandraprakashcp2007.kscos_canteen -c android.intent.category.LAUNCHER 1 && sleep 3 && adb logcat -d -t 1000 | grep -iE "FATAL EXCEPTION|AndroidRuntime|f lutter|supabase" | tail -80
+]1341;command_started;command=616462207368656c6c206d6f6e6b6579202d7020636f6d2e6368616e6472617072616b6173686370323030372e6b73636f735f63616e7465656e202d6320616e64726f69642e696e74656e742e63617465676f72792e4c41554e434845522031  bash arg: -p
+  bash arg: com.chandraprakashcp2007.kscos_canteen
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.chandraprakashcp2007.kscos_canteen, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.chandraprakashcp2007.kscos_canteen"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.chandraprakashcp2007.kscos_canteen"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=109ms (0ms mobile, 0ms wifi, 109ms not connected)
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedcd ~/Documents/FlutterProjects/kscos_canteen || exit 1
+]1341;command_started;command=6364207e2f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedexport PATH="$HOME/develop/flutter/bin:$HOME/Library/Android/sdk/platform-tools:$PATH"
+]1341;command_started;command=6578706f727420504154483d2224484f4d452f646576656c6f702f666c75747465722f62696e3a24484f4d452f4c6962726172792f416e64726f69642f73646b2f706c6174666f726d2d746f6f6c733a245041544822]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "========== KSCOS REPAIR DIAGNOSTIC =========="
+]1341;command_started;command=6563686f20223d3d3d3d3d3d3d3d3d3d204b53434f532052455041495220444941474e4f53544943203d3d3d3d3d3d3d3d3d3d22========== KSCOS REPAIR DIAGNOSTIC ==========
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho ""
+]1341;command_started;command=6563686f202222
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "===== 1. VIDEO AND IMAGE ASSETS ====="
+]1341;command_started;command=6563686f20223d3d3d3d3d20312e20564944454f20414e4420494d41474520415353455453203d3d3d3d3d22===== 1. VIDEO AND IMAGE ASSETS =====
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedfind assets -type f 2>/dev/null | grep -Ei '\.(mp4|mov|webm|m4v|jpg|jpeg|png|webp)$' | head -100
+]1341;command_started;command=66696e6420617373657473202d74797065206620323e202f6465762f6e756c6c]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho ""
+]1341;command_started;command=6563686f202222
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "===== 2. SPLASH / VIDEO IMPLEMENTATION ====="
+]1341;command_started;command=6563686f20223d3d3d3d3d20322e2053504c415348202f20564944454f20494d504c454d454e544154494f4e203d3d3d3d3d22===== 2. SPLASH / VIDEO IMPLEMENTATION =====
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedgrep -RniE \
+> "VideoPlayerController|setPlaybackSpeed|playbackSpeed|initialize\(\)|SplashScreen|splash|intro|Image\.asset|AssetImage" \
+> lib --include="*.dart" 2>/dev/null | head -180
+]1341;command_started;command=67726570202d526e69452022566964656f506c61796572436f6e74726f6c6c65727c736574506c61796261636b53706565647c706c61796261636b53706565647c696e697469616c697a655c285c297c53706c61736853637265656e7c73706c6173687c696e74726f7c496d6167655c2e61737365747c4173736574496d61676522206c6962202d2d696e636c7564653d222a2e646172742220323e202f6465762f6e756c6clib/core/theme/app_typography.dart:15:  // 1. Display Serif Titles (For Splash, Hero sections & Brand Statements)
+lib/core/services/secure_supabase_storage.dart:21:  Future<void> initialize() async {
+lib/core/router/app_router.dart:7:import '../../features/splash/splash_screen.dart';
+lib/core/router/app_router.dart:39:  static const String splash = '/';
+lib/core/router/app_router.dart:87:    initialLocation: AppRoutes.splash,
+lib/core/router/app_router.dart:92:        path: AppRoutes.splash,
+lib/core/router/app_router.dart:93:        builder: (context, state) => SplashScreen(
+lib/core/router/app_router.dart:518:      location == AppRoutes.splash ||
+lib/features/home/student_home_screen.dart:137:                      // Mini Crown Emblem with Hero Handoff from Splash
+lib/features/splash/splash_screen.dart:9:class SplashScreen extends ConsumerStatefulWidget {
+lib/features/splash/splash_screen.dart:12:  const SplashScreen({super.key, this.onAnimationComplete});
+lib/features/splash/splash_screen.dart:15:  ConsumerState<SplashScreen> createState() => _SplashScreenState();
+lib/features/splash/splash_screen.dart:18:class _SplashScreenState extends ConsumerState<SplashScreen>
+lib/features/onboarding/onboarding_screen.dart:50:      illustrationUrl: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80',
+lib/features/onboarding/onboarding_screen.dart:57:      illustrationUrl: 'https://images.unsplash.com/photo-1568667256549-094345857637?w=800&q=80',
+lib/features/onboarding/onboarding_screen.dart:64:      illustrationUrl: 'https://images.unsplash.com/photo-1526367790999-0150786686a2?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:21:      bannerUrl: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:34:      bannerUrl: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:47:      bannerUrl: 'https://images.unsplash.com/photo-1568667256549-094345857637?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:66:      bannerUrl: 'https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:79:      bannerUrl: 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=800&q=80',
+lib/shared/repositories/mock_campus_repository.dart:100:      imageUrl: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:113:      imageUrl: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:126:      imageUrl: 'https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:139:      imageUrl: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:152:      imageUrl: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:167:      imageUrl: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:180:      imageUrl: 'https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:193:      imageUrl: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:208:      imageUrl: 'https://images.unsplash.com/photo-1568667256549-094345857637?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:229:      imageUrl: 'https://images.unsplash.com/photo-1562774053-701939374585?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:242:      imageUrl: 'https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:255:      imageUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:270:      imageUrl: 'https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:283:      imageUrl: 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:296:      imageUrl: 'https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:311:      imageUrl: 'https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:324:      imageUrl: 'https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=600&q=80',
+lib/shared/repositories/mock_campus_repository.dart:338:      imageUrl: 'https://images.unsplash.com/photo-1585336261026-77884ff36662?w=600&q=80',
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho ""
+]1341;command_started;command=6563686f202222
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "===== 3. SUPABASE CONFIGURATION (KEYS REDACTED) ====="
+]1341;command_started;command=6563686f20223d3d3d3d3d20332e20535550414241534520434f4e46494755524154494f4e20284b45595320524544414354454429203d3d3d3d3d22===== 3. SUPABASE CONFIGURATION (KEYS REDACTED) =====
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedgrep -RniE \
+> "Supabase\.initialize|SUPABASE_URL|SUPABASE_ANON_KEY|SUPABASE_PUBLISHABLE_KEY|supabaseUrl|supabaseKey|signInWithPassword|authStateChanges" \
+> lib --include="*.dart" 2>/dev/null | \
+> sed -E 's/(supabaseKey|SUPABASE_ANON_KEY|SUPABASE_PUBLISHABLE_KEY)([^,=]*[,=][[:space:]]*)[^,)]*/\1\2[REDACTED]/Ig' | head -160
+]1341;command_started;command=67726570202d526e6945202253757061626173655c2e696e697469616c697a657c53555041424153455f55524c7c53555041424153455f414e4f4e5f4b45597c53555041424153455f5055424c49534841424c455f4b45597c737570616261736555726c7c73757061626173654b65797c7369676e496e5769746850617373776f72647c6175746853746174654368616e67657322206c6962202d2d696e636c7564653d222a2e646172742220323e202f6465762f6e756c6clib/core/services/supabase_backend_configuration.dart:17:    url: String.fromEnvironment('SUPABASE_URL'),
+lib/core/services/supabase_backend_configuration.dart:18:    anonKey: String.fromEnvironment('SUPABASE_ANON_KEY'),[REDACTED]
+lib/core/services/supabase_backend_configuration.dart:25:      return 'Supabase is not configured for this app build. Add SUPABASE_URL and SUPABASE_ANON_KEY to the Flutter run configuration.';
+lib/core/services/supabase_backend_configuration.dart:28:      return 'SUPABASE_URL is missing from the Flutter run configuration.';
+lib/core/services/supabase_backend_configuration.dart:31:      return 'SUPABASE_ANON_KEY is missing from the Flutter run configuration.';
+lib/core/services/supabase_backend_configuration.dart:35:      return 'SUPABASE_URL is not a valid project URL.';
+lib/core/services/supabase_backend_configuration.dart:42:      return 'SUPABASE_URL must use HTTPS. HTTP is allowed only for a local test server.';
+lib/core/services/supabase_backend_configuration.dart:45:      return 'SUPABASE_ANON_KEY does not look like a valid public client key.';
+lib/core/services/supabase_auth_service.dart:292:    final response = await client.auth.signInWithPassword(
+lib/core/widgets/backend_setup_notice.dart:46:                'In Android Studio: Run → Edit Configurations → Flutter → Additional run args. Add --dart-define=SUPABASE_URL=https://<project-ref>.supabase.co and --dart-define=SUPABASE_ANON_KEY=[REDACTED],
+lib/main.dart:34:      await Supabase.initialize(
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finished
+]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho ""
+]1341;command_started;command=6563686f202222
+]1341;command_finished;exit_code=0;current_directory=2f55736572732f73756468617273616e682f446f63756d656e74732f466c757474657250726f6a656374732f6b73636f735f63616e7465656e]1341;prompt_startedMac:kscos_canteen sudharsanh$ ]1341;prompt_finishedecho "===== 4. VIDEO DECLARATIONSecho "===== 4. VIDEO DECLARATIONS|video_player|flutter:" pubspec.yaml
+> 
+> echo ""
+> echo "===== 5. GIT STATUS — PRESERVE ALL CHANGES ====="
+> git status --short
+> 
+> echo ""
+> echo "===== 6. SUPABASE PROJECT URL REFERENCES ====="
+> grep -RhoE 'https://[a-zA-Z0-9-]+\.supabase\.co' \
+> lib --include="*.dart" 2>/dev/null | sort -u
+> 
+> echo ""
+> echo "===== DIAGNOSTIC COMPLETE ====="
+> 
+> C[K
